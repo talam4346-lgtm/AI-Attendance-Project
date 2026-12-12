@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*.pyd
+
+.venv/
+**/.venv/
+venv/
+
+.env
+.env.*
+!.env.example
+**/.streamlit/secrets.toml
+
+ai-attendance-project-app/src/database/local_data.json
+
+Thumbs.db
+.DS_Store
